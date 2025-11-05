@@ -1,0 +1,31 @@
+ server:
+   port: 8081
+  
+ spring.datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    url: jdbc:mysql://127.0.0.1:3306/microservices?serverTimeZone=UTC
+    password: manager@123
+    
+   
+ spring:
+   jpa:
+    hibernate.ddl-auto: update
+    show-sql: true
+    properties.dialect: org.hibernate.dialect.MySQL57Dialect
+
+  
+   application:
+    name: USER_SERVICE
+ eureka:
+  instance:
+    prefer-ip-address: true
+  client:
+    fetch-registry: true
+    register-with-eureka: true
+    service-url:
+      defaultZone: http://localhost:8083/eureka
+  server:
+    enableSelfPreservation: false
+     
+      
