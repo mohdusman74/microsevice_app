@@ -5,7 +5,7 @@
     driver-class-name: com.mysql.cj.jdbc.Driver
     username: root
     url: jdbc:mysql://127.0.0.1:3306/microservices?serverTimeZone=UTC
-    password: manager
+    password: manager@123
     
    
  spring:
